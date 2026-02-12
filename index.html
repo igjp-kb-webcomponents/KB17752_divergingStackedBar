@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="shortcut icon" href="wc.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ignite UI for WebComponents App</title>
+</head>
+
+<body class="ig-typography ig-scroll">
+  <div class="chartContainer">
+    <igc-data-chart id="leftBarChart" width="550px" height="400px">
+      <igc-numeric-x-axis id="xAxisLeft" name="xAxisLeft" minimum-value="0" maximum-value="100" is-inverted="true">
+      </igc-numeric-x-axis>
+      <igc-category-y-axis id="yAxisLeft" name="yAxisLeft" label="Label" label-location="outsideLeft"
+        major-stroke-thickness="0" gap=".5"></igc-category-y-axis>
+      <igc-category-y-axis id="yAxisDummy" name="yAxisDummy" label="Label" label-location="outsideRight"
+        label-extent="0" major-stroke-thickness="0"></igc-category-y-axis>
+      <igc-stacked-bar-series id="stackedSeriesLeft" name="stackedSeriesLeft">
+        <igc-stacked-fragment-series name="series1" value-member-path="Value1" brush="#FF0461" outline="#FF0461">
+        </igc-stacked-fragment-series>
+        <igc-stacked-fragment-series name="series2" value-member-path="Value2" brush="#FF69A3" outline="#FF69A3">
+        </igc-stacked-fragment-series>
+        <igc-stacked-fragment-series name="series3" value-member-path="Value3" brush="#FFBEDA" outline="#FFBEDA">
+        </igc-stacked-fragment-series>
+      </igc-stacked-bar-series>
+    </igc-data-chart>
+
+    <igc-data-chart id="rightBarChart" width="550px" height="400px">
+      <igc-numeric-x-axis id="xAxisRight" name="xAxisRight" minimum-value="0" maximum-value="100">
+      </igc-numeric-x-axis>
+      <igc-category-y-axis id="yAxisRight" name="yAxisRight" label="Label" label-location="outsideRight"
+        major-stroke-thickness="0" gap=".5"></igc-category-y-axis>
+      <igc-category-y-axis id="yAxisDummy" name="yAxisDummy" label="Label" label-location="outsideLeft" label-extent="0"
+        major-stroke-thickness="0" label-text-color="transparent"></igc-category-y-axis>
+      <igc-stacked-bar-series id="stackedSeriesRight" name="stackedSeriesRight">
+        <igc-stacked-fragment-series name="series1" value-member-path="Value1" brush="#005FFF" outline="#005FFF">
+        </igc-stacked-fragment-series>
+        <igc-stacked-fragment-series name="series2" value-member-path="Value2" brush="#5D99FF" outline="#5D99FF">
+        </igc-stacked-fragment-series>
+        <igc-stacked-fragment-series name="series3" value-member-path="Value3" brush="#BAD3FF" outline="#BAD3FF">
+        </igc-stacked-fragment-series>
+      </igc-stacked-bar-series>
+    </igc-data-chart>
+
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
